@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+weights/
+*.jpg
+*.png
+*.csv
+*.log
+.vscode/
